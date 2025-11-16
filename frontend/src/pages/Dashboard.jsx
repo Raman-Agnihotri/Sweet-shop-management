@@ -48,7 +48,7 @@ const Dashboard = () => {
   if (loading) {
     return (
       <div className="min-h-screen flex items-center justify-center">
-        <Loader2 className="w-12 h-12 animate-spin text-purple-600" />
+        <Loader2 className="w-12 h-12 animate-spin text-blue-600" />
       </div>
     )
   }
@@ -60,7 +60,7 @@ const Dashboard = () => {
 
       {/* Header */}
       <div className="text-center space-y-2 mb-8 animate-fade-in">
-        <h1 className="text-4xl md:text-5xl font-bold bg-gradient-to-r from-pink-600 to-purple-600 bg-clip-text text-transparent">
+        <h1 className="text-4xl md:text-5xl font-bold bg-gradient-to-r from-blue-600 via-cyan-600 to-teal-600 bg-clip-text text-transparent">
           {user?.role === 'admin' ? 'Product Catalog' : 'Sweet Collection'}
         </h1>
         <p className="text-gray-600 text-lg">
@@ -77,7 +77,7 @@ const Dashboard = () => {
             <p className="text-gray-500 mt-2">Try adjusting your search filters</p>
             <button
               onClick={() => window.location.reload()}
-              className="mt-6 px-6 py-2 bg-gradient-to-r from-pink-500 to-purple-600 text-white rounded-full font-semibold hover:shadow-lg transition-all"
+              className="mt-6 px-6 py-2 bg-gradient-to-r from-blue-500 to-cyan-600 text-white rounded-lg font-semibold hover:shadow-lg transition-all"
             >
               Reset Search
             </button>
@@ -88,10 +88,10 @@ const Dashboard = () => {
           {/* Results Count */}
           <div className="flex justify-between items-center">
             <p className="text-gray-600">
-              Showing <span className="font-bold text-purple-600">{filteredSweets.length}</span> {filteredSweets.length === 1 ? 'sweet' : 'sweets'}
+              Showing <span className="font-bold text-blue-600">{filteredSweets.length}</span> {filteredSweets.length === 1 ? 'sweet' : 'sweets'}
             </p>
             {user?.role !== 'admin' && getCartCount() > 0 && (
-              <div className="bg-green-100 text-green-700 px-4 py-2 rounded-full font-semibold">
+              <div className="bg-emerald-100 text-emerald-700 px-4 py-2 rounded-lg font-semibold border border-emerald-200">
                 {getCartCount()} item{getCartCount() > 1 ? 's' : ''} in cart
               </div>
             )}

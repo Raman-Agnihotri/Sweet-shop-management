@@ -98,7 +98,7 @@ const SweetCard = ({ sweet, isAdmin, onUpdate, onDelete }) => {
 
       <div className="p-6 space-y-4">
         <div className="flex items-center justify-between">
-          <span className="px-3 py-1 bg-purple-100 text-purple-700 rounded-full text-xs font-semibold capitalize">
+          <span className="px-3 py-1 bg-blue-100 text-blue-700 rounded-full text-xs font-semibold capitalize">
             {sweet.category}
           </span>
           <div className="flex items-center space-x-2">
@@ -123,7 +123,7 @@ const SweetCard = ({ sweet, isAdmin, onUpdate, onDelete }) => {
               max={sweet.quantity}
               value={quantity}
               onChange={(e) => setQuantity(Math.min(Math.max(1, parseInt(e.target.value) || 1), sweet.quantity))}
-              className="w-20 px-3 py-1 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-purple-500"
+              className="w-20 px-3 py-1 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500"
             />
           </div>
         )}
@@ -151,7 +151,7 @@ const SweetCard = ({ sweet, isAdmin, onUpdate, onDelete }) => {
                 className={`flex-1 flex items-center justify-center space-x-2 px-4 py-3 rounded-xl font-semibold transition-all ${
                   sweet.quantity === 0
                     ? 'bg-gray-200 text-gray-400 cursor-not-allowed'
-                    : 'bg-gradient-to-r from-pink-500 to-purple-600 text-white hover:shadow-lg hover:scale-105'
+                    : 'bg-gradient-to-r from-blue-500 to-cyan-600 text-white hover:shadow-lg hover:scale-105'
                 }`}
               >
                 <ShoppingCart className="w-5 h-5" />

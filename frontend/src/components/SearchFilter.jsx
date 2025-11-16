@@ -34,7 +34,7 @@ const SearchFilter = ({ onSearch }) => {
         className={`fixed left-0 top-1/2 -translate-y-1/2 z-40 px-3 py-4 rounded-r-2xl font-semibold transition-all flex flex-col items-center space-y-2 shadow-lg ${
           isOpen
             ? 'bg-red-500 text-white hover:bg-red-600'
-            : 'bg-gradient-to-r from-pink-500 to-purple-600 text-white hover:shadow-xl'
+            : 'bg-gradient-to-r from-blue-500 to-cyan-600 text-white hover:shadow-xl'
         }`}
       >
         {isOpen ? (
@@ -47,7 +47,7 @@ const SearchFilter = ({ onSearch }) => {
             <Filter className="w-6 h-6" />
             <span className="text-xs font-bold">Filter</span>
             {hasActiveFilters && (
-              <span className="bg-white text-purple-600 rounded-full w-6 h-6 flex items-center justify-center text-xs font-bold">
+              <span className="bg-white text-blue-600 rounded-full w-6 h-6 flex items-center justify-center text-xs font-bold">
                 {[filters.category, filters.minPrice, filters.maxPrice].filter(Boolean).length}
               </span>
             )}
@@ -64,7 +64,7 @@ const SearchFilter = ({ onSearch }) => {
         <div className="p-6 space-y-6 mt-16">
           {/* Header */}
           <div className="flex justify-between items-center">
-            <h3 className="text-xl font-bold bg-gradient-to-r from-pink-600 to-purple-600 bg-clip-text text-transparent">
+            <h3 className="text-xl font-bold bg-gradient-to-r from-blue-600 via-cyan-600 to-teal-600 bg-clip-text text-transparent">
               Filters
             </h3>
             {hasActiveFilters && (
@@ -88,7 +88,7 @@ const SearchFilter = ({ onSearch }) => {
                 placeholder="Search sweets..."
                 value={filters.name}
                 onChange={(e) => handleFilterChange('name', e.target.value)}
-                className="w-full pl-10 pr-10 py-2 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-purple-500"
+                className="w-full pl-10 pr-10 py-2 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-blue-500"
               />
               {filters.name && (
                 <button
@@ -109,7 +109,7 @@ const SearchFilter = ({ onSearch }) => {
                 onClick={() => handleFilterChange('category', '')}
                 className={`w-full text-left px-4 py-2 rounded-lg transition-all ${
                   filters.category === ''
-                    ? 'bg-gradient-to-r from-pink-500 to-purple-600 text-white font-semibold'
+                    ? 'bg-gradient-to-r from-blue-500 to-cyan-600 text-white font-semibold'
                     : 'bg-gray-100 text-gray-700 hover:bg-gray-200'
                 }`}
               >
@@ -121,7 +121,7 @@ const SearchFilter = ({ onSearch }) => {
                   onClick={() => handleFilterChange('category', cat)}
                   className={`w-full text-left px-4 py-2 rounded-lg transition-all capitalize ${
                     filters.category === cat
-                      ? 'bg-gradient-to-r from-pink-500 to-purple-600 text-white font-semibold'
+                      ? 'bg-gradient-to-r from-blue-500 to-cyan-600 text-white font-semibold'
                       : 'bg-gray-100 text-gray-700 hover:bg-gray-200'
                   }`}
                 >
@@ -142,7 +142,7 @@ const SearchFilter = ({ onSearch }) => {
                   placeholder="₹0"
                   value={filters.minPrice}
                   onChange={(e) => handleFilterChange('minPrice', e.target.value)}
-                  className="w-full px-4 py-2 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-purple-500"
+                  className="w-full px-4 py-2 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-blue-500"
                 />
               </div>
               <div>
@@ -152,7 +152,7 @@ const SearchFilter = ({ onSearch }) => {
                   placeholder="₹1000"
                   value={filters.maxPrice}
                   onChange={(e) => handleFilterChange('maxPrice', e.target.value)}
-                  className="w-full px-4 py-2 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-purple-500"
+                  className="w-full px-4 py-2 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-blue-500"
                 />
               </div>
             </div>
@@ -164,9 +164,9 @@ const SearchFilter = ({ onSearch }) => {
               <p className="text-xs font-semibold text-gray-600 mb-2">Active Filters:</p>
               <div className="flex flex-wrap gap-2">
                 {filters.category && (
-                  <span className="px-2 py-1 bg-purple-100 text-purple-700 rounded-full text-xs font-semibold flex items-center space-x-1">
+                  <span className="px-2 py-1 bg-blue-100 text-blue-700 rounded-full text-xs font-semibold flex items-center space-x-1">
                     <span className="capitalize">{filters.category.replace('-', ' ')}</span>
-                    <button onClick={() => handleFilterChange('category', '')} className="hover:bg-purple-200 rounded-full">
+                    <button onClick={() => handleFilterChange('category', '')} className="hover:bg-blue-200 rounded-full">
                       <X className="w-3 h-3" />
                     </button>
                   </span>

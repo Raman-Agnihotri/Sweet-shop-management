@@ -131,7 +131,7 @@ const AdminOrders = () => {
   if (loading) {
     return (
       <div className="max-w-7xl mx-auto px-4 py-16 text-center">
-        <div className="animate-spin w-12 h-12 border-4 border-purple-600 border-t-transparent rounded-full mx-auto"></div>
+        <div className="animate-spin w-12 h-12 border-4 border-blue-600 border-t-transparent rounded-full mx-auto"></div>
       </div>
     )
   }
@@ -140,7 +140,7 @@ const AdminOrders = () => {
     <div className="max-w-7xl mx-auto px-4 py-8 space-y-8">
       <div className="flex justify-between items-center">
         <div>
-          <h1 className="text-4xl font-bold bg-gradient-to-r from-pink-600 to-purple-600 bg-clip-text text-transparent">
+          <h1 className="text-4xl font-bold bg-gradient-to-r from-blue-600 via-cyan-600 to-teal-600 bg-clip-text text-transparent">
             Order Management
           </h1>
           <p className="text-gray-600 mt-2">Approve or reject customer orders</p>
@@ -184,7 +184,7 @@ const AdminOrders = () => {
             onClick={() => setFilter(status)}
             className={`px-6 py-3 rounded-xl font-semibold transition-all capitalize whitespace-nowrap ${
               filter === status
-                ? 'bg-gradient-to-r from-pink-500 to-purple-600 text-white shadow-lg'
+                ? 'bg-gradient-to-r from-blue-500 to-cyan-600 text-white shadow-lg'
                 : 'bg-white text-gray-600 hover:bg-gray-50'
             }`}
           >
@@ -206,7 +206,7 @@ const AdminOrders = () => {
               <div className="flex justify-between items-start">
                 <div className="space-y-1">
                   <div className="flex items-center space-x-2">
-                    <User className="w-5 h-5 text-purple-600" />
+                    <User className="w-5 h-5 text-blue-600" />
                     <p className="font-bold text-lg">{order.user?.name}</p>
                   </div>
                   <p className="text-sm text-gray-500">{order.user?.email}</p>
@@ -252,7 +252,7 @@ const AdminOrders = () => {
                       <p className="font-semibold">{item.name}</p>
                       <p className="text-sm text-gray-500">Qty: {item.quantity} × ₹{item.price}</p>
                     </div>
-                    <p className="font-bold text-purple-600">₹{(item.price * item.quantity).toFixed(2)}</p>
+                    <p className="font-bold text-blue-600">₹{(item.price * item.quantity).toFixed(2)}</p>
                   </div>
                 ))}
               </div>

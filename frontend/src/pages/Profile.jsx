@@ -122,7 +122,7 @@ const Profile = () => {
   if (loading) {
     return (
       <div className="max-w-7xl mx-auto px-4 py-16 text-center">
-        <div className="animate-spin w-12 h-12 border-4 border-purple-600 border-t-transparent rounded-full mx-auto"></div>
+        <div className="animate-spin w-12 h-12 border-4 border-blue-600 border-t-transparent rounded-full mx-auto"></div>
       </div>
     )
   }
@@ -131,7 +131,7 @@ const Profile = () => {
     <div className="max-w-7xl mx-auto px-4 py-8 space-y-8">
       {/* Header */}
       <div className="text-center space-y-2 animate-fade-in">
-        <h1 className="text-4xl font-bold bg-gradient-to-r from-pink-600 to-purple-600 bg-clip-text text-transparent">
+        <h1 className="text-4xl font-bold bg-gradient-to-r from-blue-600 via-cyan-600 to-teal-600 bg-clip-text text-transparent">
           My Profile
         </h1>
         <p className="text-gray-600">Manage your account and view order history</p>
@@ -146,7 +146,7 @@ const Profile = () => {
               {!isEditing ? (
                 <button
                   onClick={() => setIsEditing(true)}
-                  className="p-2 bg-purple-100 text-purple-600 rounded-lg hover:bg-purple-200 transition-all"
+                  className="p-2 bg-blue-100 text-blue-600 rounded-lg hover:bg-blue-200 transition-all"
                 >
                   <Edit2 className="w-5 h-5" />
                 </button>
@@ -180,11 +180,11 @@ const Profile = () => {
                     type="text"
                     value={formData.name}
                     onChange={(e) => setFormData({ ...formData, name: e.target.value })}
-                    className="w-full px-4 py-2 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-purple-500"
+                    className="w-full px-4 py-2 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-blue-500"
                   />
                 ) : (
                   <div className="flex items-center space-x-2 text-gray-800">
-                    <User className="w-5 h-5 text-purple-600" />
+                    <User className="w-5 h-5 text-blue-600" />
                     <span>{profile?.name}</span>
                   </div>
                 )}
@@ -194,7 +194,7 @@ const Profile = () => {
               <div>
                 <label className="block text-sm font-semibold text-gray-700 mb-2">Email</label>
                 <div className="flex items-center space-x-2 text-gray-800">
-                  <Mail className="w-5 h-5 text-purple-600" />
+                  <Mail className="w-5 h-5 text-blue-600" />
                   <span>{profile?.email}</span>
                 </div>
               </div>
@@ -207,12 +207,12 @@ const Profile = () => {
                     type="tel"
                     value={formData.phone}
                     onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
-                    className="w-full px-4 py-2 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-purple-500"
+                    className="w-full px-4 py-2 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-blue-500"
                     placeholder="Enter phone number"
                   />
                 ) : (
                   <div className="flex items-center space-x-2 text-gray-800">
-                    <Phone className="w-5 h-5 text-purple-600" />
+                    <Phone className="w-5 h-5 text-blue-600" />
                     <span>{profile?.phone || 'Not provided'}</span>
                   </div>
                 )}
@@ -221,7 +221,7 @@ const Profile = () => {
               {/* Address */}
               <div>
                 <label className="block text-sm font-semibold text-gray-700 mb-2 flex items-center space-x-2">
-                  <MapPin className="w-5 h-5 text-purple-600" />
+                  <MapPin className="w-5 h-5 text-blue-600" />
                   <span>Address</span>
                 </label>
                 {isEditing ? (
@@ -231,7 +231,7 @@ const Profile = () => {
                       placeholder="Street Address"
                       value={formData.address.street}
                       onChange={(e) => setFormData({ ...formData, address: { ...formData.address, street: e.target.value }})}
-                      className="w-full px-4 py-2 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-purple-500"
+                      className="w-full px-4 py-2 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-blue-500"
                     />
                     <div className="grid grid-cols-2 gap-2">
                       <input
@@ -239,14 +239,14 @@ const Profile = () => {
                         placeholder="City"
                         value={formData.address.city}
                         onChange={(e) => setFormData({ ...formData, address: { ...formData.address, city: e.target.value }})}
-                        className="w-full px-4 py-2 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-purple-500"
+                        className="w-full px-4 py-2 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-blue-500"
                       />
                       <input
                         type="text"
                         placeholder="State"
                         value={formData.address.state}
                         onChange={(e) => setFormData({ ...formData, address: { ...formData.address, state: e.target.value }})}
-                        className="w-full px-4 py-2 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-purple-500"
+                        className="w-full px-4 py-2 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-blue-500"
                       />
                     </div>
                     <input
@@ -254,7 +254,7 @@ const Profile = () => {
                       placeholder="Pincode"
                       value={formData.address.pincode}
                       onChange={(e) => setFormData({ ...formData, address: { ...formData.address, pincode: e.target.value }})}
-                      className="w-full px-4 py-2 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-purple-500"
+                      className="w-full px-4 py-2 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-blue-500"
                     />
                   </div>
                 ) : (
@@ -279,7 +279,7 @@ const Profile = () => {
         <div className="lg:col-span-2">
           <div className="glass rounded-2xl p-6 space-y-6">
             <h2 className="text-xl font-bold text-gray-800 flex items-center space-x-2">
-              <Package className="w-6 h-6 text-purple-600" />
+              <Package className="w-6 h-6 text-blue-600" />
               <span>Order History</span>
             </h2>
 
@@ -329,14 +329,14 @@ const Profile = () => {
                       {order.items.map((item, index) => (
                         <div key={index} className="flex justify-between text-sm">
                           <span className="text-gray-700">{item.name} x {item.quantity}</span>
-                          <span className="font-semibold text-purple-600">₹{(item.price * item.quantity).toFixed(2)}</span>
+                          <span className="font-semibold text-blue-600">₹{(item.price * item.quantity).toFixed(2)}</span>
                         </div>
                       ))}
                     </div>
 
                     <div className="border-t pt-2 flex justify-between font-bold">
                       <span>Total</span>
-                      <span className="text-purple-600">₹{order.totalAmount.toFixed(2)}</span>
+                      <span className="text-blue-600">₹{order.totalAmount.toFixed(2)}</span>
                     </div>
                   </div>
                 ))}

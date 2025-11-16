@@ -41,10 +41,10 @@ const Register = () => {
       <div className="w-full max-w-md">
         <div className="glass rounded-3xl p-8 space-y-6 animate-slide-up">
           <div className="text-center space-y-2">
-            <div className="bg-gradient-to-r from-pink-500 to-purple-600 w-16 h-16 rounded-2xl flex items-center justify-center mx-auto">
+            <div className="bg-gradient-to-r from-blue-500 to-cyan-600 w-16 h-16 rounded-2xl flex items-center justify-center mx-auto shadow-lg">
               <Candy className="w-8 h-8 text-white" />
             </div>
-            <h2 className="text-3xl font-bold bg-gradient-to-r from-pink-600 to-purple-600 bg-clip-text text-transparent">
+            <h2 className="text-3xl font-bold bg-gradient-to-r from-blue-600 via-cyan-600 to-teal-600 bg-clip-text text-transparent">
               Join Sweet Shop
             </h2>
             <p className="text-gray-600">Create your account and start shopping</p>
@@ -60,7 +60,7 @@ const Register = () => {
                   required
                   value={formData.name}
                   onChange={(e) => setFormData({ ...formData, name: e.target.value })}
-                  className="w-full pl-11 pr-4 py-3 rounded-xl border border-gray-300 focus:outline-none focus:ring-2 focus:ring-purple-500"
+                  className="w-full pl-11 pr-4 py-3 rounded-xl border border-gray-300 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-blue-500"
                   placeholder="Your name"
                 />
               </div>
@@ -75,7 +75,7 @@ const Register = () => {
                   required
                   value={formData.email}
                   onChange={(e) => setFormData({ ...formData, email: e.target.value })}
-                  className="w-full pl-11 pr-4 py-3 rounded-xl border border-gray-300 focus:outline-none focus:ring-2 focus:ring-purple-500"
+                  className="w-full pl-11 pr-4 py-3 rounded-xl border border-gray-300 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-blue-500"
                   placeholder="your@email.com"
                 />
               </div>
@@ -89,7 +89,7 @@ const Register = () => {
                   type="tel"
                   value={formData.phone}
                   onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
-                  className="w-full pl-11 pr-4 py-3 rounded-xl border border-gray-300 focus:outline-none focus:ring-2 focus:ring-purple-500"
+                  className="w-full pl-11 pr-4 py-3 rounded-xl border border-gray-300 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-blue-500"
                   placeholder="Enter your phone number"
                 />
               </div>
@@ -105,7 +105,7 @@ const Register = () => {
                   minLength="6"
                   value={formData.password}
                   onChange={(e) => setFormData({ ...formData, password: e.target.value })}
-                  className="w-full pl-11 pr-4 py-3 rounded-xl border border-gray-300 focus:outline-none focus:ring-2 focus:ring-purple-500"
+                  className="w-full pl-11 pr-4 py-3 rounded-xl border border-gray-300 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-blue-500"
                   placeholder="••••••••"
                 />
               </div>
@@ -121,7 +121,7 @@ const Register = () => {
                   minLength="6"
                   value={formData.confirmPassword}
                   onChange={(e) => setFormData({ ...formData, confirmPassword: e.target.value })}
-                  className="w-full pl-11 pr-4 py-3 rounded-xl border border-gray-300 focus:outline-none focus:ring-2 focus:ring-purple-500"
+                  className="w-full pl-11 pr-4 py-3 rounded-xl border border-gray-300 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-blue-500"
                   placeholder="••••••••"
                 />
               </div>
@@ -136,8 +136,8 @@ const Register = () => {
                   onClick={() => setFormData({ ...formData, role: 'user' })}
                   className={`flex items-center justify-center space-x-2 px-4 py-3 rounded-xl border-2 transition-all ${
                     formData.role === 'user'
-                      ? 'border-purple-600 bg-purple-50 text-purple-600'
-                      : 'border-gray-300 text-gray-600 hover:border-purple-300'
+                      ? 'border-blue-600 bg-blue-50 text-blue-600'
+                      : 'border-gray-300 text-gray-600 hover:border-blue-300'
                   }`}
                 >
                   <User className="w-5 h-5" />
@@ -149,8 +149,8 @@ const Register = () => {
                   onClick={() => setFormData({ ...formData, role: 'admin' })}
                   className={`flex items-center justify-center space-x-2 px-4 py-3 rounded-xl border-2 transition-all ${
                     formData.role === 'admin'
-                      ? 'border-pink-600 bg-pink-50 text-pink-600'
-                      : 'border-gray-300 text-gray-600 hover:border-pink-300'
+                      ? 'border-cyan-600 bg-cyan-50 text-cyan-600'
+                      : 'border-gray-300 text-gray-600 hover:border-cyan-300'
                   }`}
                 >
                   <Shield className="w-5 h-5" />
@@ -158,7 +158,7 @@ const Register = () => {
                 </button>
               </div>
               {formData.role === 'admin' && (
-                <p className="text-xs text-pink-600 mt-2 flex items-center space-x-1">
+                <p className="text-xs text-cyan-600 mt-2 flex items-center space-x-1">
                   <Shield className="w-3 h-3" />
                   <span>Admin can manage inventory and products</span>
                 </p>
@@ -168,7 +168,7 @@ const Register = () => {
             <button
               type="submit"
               disabled={loading}
-              className="w-full py-3 bg-gradient-to-r from-pink-500 to-purple-600 text-white rounded-xl font-semibold hover:shadow-lg transition-all hover:scale-105 disabled:opacity-50"
+              className="w-full py-3 bg-gradient-to-r from-blue-500 to-cyan-600 text-white rounded-xl font-semibold hover:shadow-lg transition-all hover:scale-105 disabled:opacity-50"
             >
               {loading ? 'Creating account...' : 'Create Account'}
             </button>
@@ -177,7 +177,7 @@ const Register = () => {
           <div className="text-center">
             <p className="text-gray-600">
               Already have an account?{' '}
-              <Link to="/login" className="text-purple-600 font-semibold hover:underline">
+              <Link to="/login" className="text-blue-600 font-semibold hover:underline">
                 Sign in here
               </Link>
             </p>

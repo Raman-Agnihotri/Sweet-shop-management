@@ -51,10 +51,10 @@ const Cart = () => {
   const getCategoryColor = (category) => {
     const colors = {
       chocolate: 'from-amber-400 to-orange-500',
-      candy: 'from-pink-400 to-rose-500',
+      candy: 'from-rose-400 to-pink-500',
       gummy: 'from-green-400 to-emerald-500',
       'hard-candy': 'from-blue-400 to-cyan-500',
-      lollipop: 'from-purple-400 to-pink-500',
+      lollipop: 'from-violet-400 to-purple-500',
       other: 'from-gray-400 to-slate-500'
     }
     return colors[category] || colors.other
@@ -75,15 +75,15 @@ const Cart = () => {
   if (cartItems.length === 0) {
     return (
       <div className="max-w-7xl mx-auto px-4 py-16">
-        <div className="glass rounded-3xl p-12 text-center space-y-6 max-w-md mx-auto animate-fade-in">
-          <div className="bg-gradient-to-r from-pink-500 to-purple-600 w-24 h-24 rounded-full flex items-center justify-center mx-auto">
-            <ShoppingBag className="w-12 h-12 text-white" />
-          </div>
+          <div className="glass rounded-3xl p-12 text-center space-y-6 max-w-md mx-auto animate-fade-in">
+            <div className="bg-gradient-to-r from-blue-500 to-cyan-600 w-24 h-24 rounded-full flex items-center justify-center mx-auto shadow-lg">
+              <ShoppingBag className="w-12 h-12 text-white" />
+            </div>
           <h2 className="text-3xl font-bold text-gray-800">Your Cart is Empty</h2>
           <p className="text-gray-600">Add some delicious sweets to get started!</p>
           <Link
             to="/dashboard"
-            className="inline-flex items-center space-x-2 px-8 py-3 bg-gradient-to-r from-pink-500 to-purple-600 text-white rounded-full font-semibold hover:shadow-lg transition-all hover:scale-105"
+            className="inline-flex items-center space-x-2 px-8 py-3 bg-gradient-to-r from-blue-500 to-cyan-600 text-white rounded-lg font-semibold hover:shadow-lg transition-all hover:scale-105"
           >
             <ArrowLeft className="w-5 h-5" />
             <span>Continue Shopping</span>
@@ -96,13 +96,13 @@ const Cart = () => {
   return (
     <div className="max-w-7xl mx-auto px-4 py-8">
       <div className="mb-8 animate-fade-in">
-        <Link
-          to="/dashboard"
-          className="inline-flex items-center space-x-2 text-purple-600 hover:text-purple-700 font-semibold"
-        >
-          <ArrowLeft className="w-5 h-5" />
-          <span>Continue Shopping</span>
-        </Link>
+          <Link
+            to="/dashboard"
+            className="inline-flex items-center space-x-2 text-blue-600 hover:text-blue-700 font-semibold"
+          >
+            <ArrowLeft className="w-5 h-5" />
+            <span>Continue Shopping</span>
+          </Link>
       </div>
 
       <div className="grid lg:grid-cols-3 gap-8">
@@ -110,7 +110,7 @@ const Cart = () => {
         <div className="lg:col-span-2 space-y-4">
           <div className="glass rounded-2xl p-6">
             <div className="flex justify-between items-center mb-6">
-              <h2 className="text-2xl font-bold bg-gradient-to-r from-pink-600 to-purple-600 bg-clip-text text-transparent">
+              <h2 className="text-2xl font-bold bg-gradient-to-r from-blue-600 via-cyan-600 to-teal-600 bg-clip-text text-transparent">
                 Shopping Cart ({cartItems.length} items)
               </h2>
               <button
@@ -181,7 +181,7 @@ const Cart = () => {
                       {/* Price */}
                       <div className="text-right">
                         <p className="text-sm text-gray-500">₹{item.price.toFixed(2)} each</p>
-                        <p className="text-xl font-bold text-purple-600">
+                        <p className="text-xl font-bold text-blue-600">
                           ₹{(item.price * item.quantity).toFixed(2)}
                         </p>
                       </div>
@@ -214,7 +214,7 @@ const Cart = () => {
               <div className="border-t pt-3">
                 <div className="flex justify-between text-lg font-bold">
                   <span>Total</span>
-                  <span className="text-purple-600">₹{getCartTotal().toFixed(2)}</span>
+                  <span className="text-blue-600">₹{getCartTotal().toFixed(2)}</span>
                 </div>
               </div>
             </div>
@@ -222,7 +222,7 @@ const Cart = () => {
             <button
               onClick={() => setShowPaymentModal(true)}
               disabled={purchasing}
-              className="w-full py-4 bg-gradient-to-r from-pink-500 to-purple-600 text-white rounded-xl font-bold text-lg hover:shadow-lg transition-all hover:scale-105 disabled:opacity-50 disabled:cursor-not-allowed"
+              className="w-full py-4 bg-gradient-to-r from-blue-500 to-cyan-600 text-white rounded-xl font-bold text-lg hover:shadow-lg transition-all hover:scale-105 disabled:opacity-50 disabled:cursor-not-allowed"
             >
               {purchasing ? (
                 <span className="flex items-center justify-center space-x-2">
@@ -257,12 +257,12 @@ const Cart = () => {
                 }}
                 className={`w-full p-4 rounded-xl border-2 transition-all flex items-center space-x-4 ${
                   paymentMethod === 'cod'
-                    ? 'border-green-500 bg-green-50'
-                    : 'border-gray-300 hover:border-green-300'
+                    ? 'border-emerald-500 bg-emerald-50'
+                    : 'border-gray-300 hover:border-emerald-300'
                 }`}
               >
                 <div className={`w-12 h-12 rounded-full flex items-center justify-center ${
-                  paymentMethod === 'cod' ? 'bg-green-500' : 'bg-gray-200'
+                  paymentMethod === 'cod' ? 'bg-emerald-500' : 'bg-gray-200'
                 }`}>
                   <ShoppingBag className={`w-6 h-6 ${paymentMethod === 'cod' ? 'text-white' : 'text-gray-600'}`} />
                 </div>
@@ -271,7 +271,7 @@ const Cart = () => {
                   <p className="text-sm text-gray-600">Pay when you receive</p>
                 </div>
                 {paymentMethod === 'cod' && (
-                  <div className="w-6 h-6 rounded-full bg-green-500 flex items-center justify-center">
+                  <div className="w-6 h-6 rounded-full bg-emerald-500 flex items-center justify-center">
                     <svg className="w-4 h-4 text-white" fill="currentColor" viewBox="0 0 20 20">
                       <path fillRule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clipRule="evenodd" />
                     </svg>
@@ -284,12 +284,12 @@ const Cart = () => {
                 onClick={() => setPaymentMethod('upi')}
                 className={`w-full p-4 rounded-xl border-2 transition-all flex items-center space-x-4 ${
                   paymentMethod === 'upi'
-                    ? 'border-purple-500 bg-purple-50'
-                    : 'border-gray-300 hover:border-purple-300'
+                    ? 'border-blue-500 bg-blue-50'
+                    : 'border-gray-300 hover:border-blue-300'
                 }`}
               >
                 <div className={`w-12 h-12 rounded-full flex items-center justify-center ${
-                  paymentMethod === 'upi' ? 'bg-purple-500' : 'bg-gray-200'
+                  paymentMethod === 'upi' ? 'bg-blue-500' : 'bg-gray-200'
                 }`}>
                   <Smartphone className={`w-6 h-6 ${paymentMethod === 'upi' ? 'text-white' : 'text-gray-600'}`} />
                 </div>
@@ -298,7 +298,7 @@ const Cart = () => {
                   <p className="text-sm text-gray-600">Pay via UPI apps</p>
                 </div>
                 {paymentMethod === 'upi' && (
-                  <div className="w-6 h-6 rounded-full bg-purple-500 flex items-center justify-center">
+                  <div className="w-6 h-6 rounded-full bg-blue-500 flex items-center justify-center">
                     <svg className="w-4 h-4 text-white" fill="currentColor" viewBox="0 0 20 20">
                       <path fillRule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clipRule="evenodd" />
                     </svg>
@@ -309,7 +309,7 @@ const Cart = () => {
 
             {/* UPI Transaction ID Input */}
             {paymentMethod === 'upi' && (
-              <div className="mb-6 bg-purple-50 p-4 rounded-xl">
+              <div className="mb-6 bg-blue-50 p-4 rounded-xl">
                 <label className="block text-sm font-semibold text-gray-700 mb-2">
                   UPI Transaction ID
                 </label>
@@ -318,7 +318,7 @@ const Cart = () => {
                   value={upiTransactionId}
                   onChange={(e) => setUpiTransactionId(e.target.value)}
                   placeholder="Enter UPI Transaction ID"
-                  className="w-full px-4 py-2 rounded-lg border border-purple-300 focus:outline-none focus:ring-2 focus:ring-purple-500"
+                  className="w-full px-4 py-2 rounded-lg border border-blue-300 focus:outline-none focus:ring-2 focus:ring-blue-500"
                 />
                 <p className="text-xs text-gray-600 mt-2">
                   Pay via any UPI app and enter the transaction ID here
@@ -330,7 +330,7 @@ const Cart = () => {
             <div className="bg-gray-50 rounded-xl p-4 mb-6">
               <div className="flex justify-between items-center">
                 <span className="text-lg font-semibold text-gray-800">Total Amount:</span>
-                <span className="text-2xl font-bold text-purple-600">₹{getCartTotal().toFixed(2)}</span>
+                <span className="text-2xl font-bold text-blue-600">₹{getCartTotal().toFixed(2)}</span>
               </div>
             </div>
 
@@ -346,7 +346,7 @@ const Cart = () => {
               <button
                 onClick={handleCheckout}
                 disabled={purchasing || (paymentMethod === 'upi' && !upiTransactionId.trim())}
-                className="flex-1 px-6 py-3 bg-gradient-to-r from-pink-500 to-purple-600 text-white rounded-xl font-semibold hover:shadow-lg transition-all disabled:opacity-50"
+                className="flex-1 px-6 py-3 bg-gradient-to-r from-blue-500 to-cyan-600 text-white rounded-xl font-semibold hover:shadow-lg transition-all disabled:opacity-50"
               >
                 {purchasing ? 'Processing...' : 'Place Order'}
               </button>

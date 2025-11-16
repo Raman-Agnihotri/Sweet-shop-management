@@ -37,10 +37,10 @@ const Navbar = () => {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center h-16">
           <Link to="/" className="flex items-center space-x-2 group">
-            <div className="bg-gradient-to-r from-pink-500 to-purple-600 p-2 rounded-xl group-hover:scale-110 transition-transform">
+            <div className="bg-gradient-to-r from-blue-500 to-cyan-600 p-2 rounded-xl group-hover:scale-110 transition-transform shadow-lg">
               <Candy className="w-6 h-6 text-white" />
             </div>
-            <span className="text-2xl font-bold bg-gradient-to-r from-pink-600 to-purple-600 bg-clip-text text-transparent">
+            <span className="text-2xl font-bold bg-gradient-to-r from-blue-600 via-cyan-600 to-teal-600 bg-clip-text text-transparent">
               Sweet Shop
             </span>
           </Link>
@@ -54,13 +54,13 @@ const Navbar = () => {
                 </Link>
                 <Link 
                   to="/login" 
-                  className="px-6 py-2 bg-gradient-to-r from-pink-500 to-purple-600 text-white rounded-full font-semibold hover:shadow-lg transition-all hover:scale-105"
+                  className="px-6 py-2 bg-gradient-to-r from-blue-500 to-cyan-600 text-white rounded-lg font-semibold hover:shadow-lg transition-all hover:scale-105"
                 >
                   Login
                 </Link>
                 <Link 
                   to="/register" 
-                  className="px-6 py-2 border-2 border-purple-600 text-purple-600 rounded-full font-semibold hover:bg-purple-50 transition-all"
+                  className="px-6 py-2 border-2 border-blue-600 text-blue-600 rounded-lg font-semibold hover:bg-blue-50 transition-all"
                 >
                   Register
                 </Link>
@@ -109,9 +109,9 @@ const Navbar = () => {
                     </Link>
                   </>
                 )}
-                <div className="flex items-center space-x-3 px-4 py-2 bg-white rounded-full shadow-md">
+                <div className="flex items-center space-x-3 px-4 py-2 bg-white rounded-lg shadow-md border border-gray-100">
                   <Link to="/profile" className="flex items-center space-x-3">
-                    <div className="bg-gradient-to-r from-pink-500 to-purple-600 p-2 rounded-full">
+                    <div className="bg-gradient-to-r from-blue-500 to-cyan-600 p-2 rounded-lg shadow-sm">
                       <User className="w-4 h-4 text-white" />
                     </div>
                     <div className="text-sm">
@@ -122,7 +122,7 @@ const Navbar = () => {
                 </div>
                 <button
                   onClick={logout}
-                  className="flex items-center space-x-2 px-4 py-2 bg-red-500 text-white rounded-full font-semibold hover:bg-red-600 transition-all hover:scale-105"
+                  className="flex items-center space-x-2 px-4 py-2 bg-red-500 text-white rounded-lg font-semibold hover:bg-red-600 transition-all hover:scale-105 shadow-sm"
                 >
                   <LogOut className="w-4 h-4" />
                   <span>Logout</span>

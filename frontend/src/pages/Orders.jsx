@@ -76,7 +76,7 @@ const Orders = () => {
   if (loading) {
     return (
       <div className="max-w-7xl mx-auto px-4 py-16 text-center">
-        <div className="animate-spin w-12 h-12 border-4 border-purple-600 border-t-transparent rounded-full mx-auto"></div>
+        <div className="animate-spin w-12 h-12 border-4 border-blue-600 border-t-transparent rounded-full mx-auto"></div>
       </div>
     )
   }
@@ -85,7 +85,7 @@ const Orders = () => {
     return (
       <div className="max-w-7xl mx-auto px-4 py-16">
         <div className="glass rounded-3xl p-12 text-center space-y-6 max-w-md mx-auto">
-          <Package className="w-24 h-24 text-purple-600 mx-auto" />
+          <Package className="w-24 h-24 text-blue-600 mx-auto" />
           <h2 className="text-3xl font-bold text-gray-800">No Orders Yet</h2>
           <p className="text-gray-600">Start shopping to place your first order!</p>
         </div>
@@ -96,7 +96,7 @@ const Orders = () => {
   return (
     <div className="max-w-7xl mx-auto px-4 py-8 space-y-8">
       <div className="text-center space-y-2">
-        <h1 className="text-4xl font-bold bg-gradient-to-r from-pink-600 to-purple-600 bg-clip-text text-transparent">
+        <h1 className="text-4xl font-bold bg-gradient-to-r from-blue-600 via-cyan-600 to-teal-600 bg-clip-text text-transparent">
           My Orders
         </h1>
         <p className="text-gray-600">Track your order status</p>
@@ -151,8 +151,8 @@ const Orders = () => {
                   </>
                 ) : (
                   <>
-                    <Smartphone className="w-4 h-4 text-purple-600" />
-                    <span className="font-semibold text-purple-600">UPI Payment</span>
+                    <Smartphone className="w-4 h-4 text-blue-600" />
+                    <span className="font-semibold text-blue-600">UPI Payment</span>
                   </>
                 )}
               </div>
@@ -165,14 +165,14 @@ const Orders = () => {
                     <p className="font-semibold">{item.name}</p>
                     <p className="text-sm text-gray-500">Qty: {item.quantity}</p>
                   </div>
-                  <p className="font-bold text-purple-600">₹{(item.price * item.quantity).toFixed(2)}</p>
+                  <p className="font-bold text-blue-600">₹{(item.price * item.quantity).toFixed(2)}</p>
                 </div>
               ))}
             </div>
 
             <div className="border-t pt-4 flex justify-between items-center">
               <span className="text-lg font-semibold">Total Amount</span>
-              <span className="text-2xl font-bold text-purple-600">₹{order.totalAmount.toFixed(2)}</span>
+              <span className="text-2xl font-bold text-blue-600">₹{order.totalAmount.toFixed(2)}</span>
             </div>
           </div>
         ))}
